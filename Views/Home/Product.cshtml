@@ -1,0 +1,46 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers;
+@model Homework2.Models.Product;
+<html>
+    <head>
+        <title>Product info</title>
+    </head>
+    <body>
+        <div class="container">
+        <form asp-controller="Home" asp-action="GetProduct" method="get">
+                <div class="mb-3">
+                    <label asp-for="@Model.productId" class="form-control">Product ID</label>
+                    <span asp-validation-for="@Model.productId" class="text-danger"></span>
+                    <input type="text" asp-for="@Model.productId" class="form-control" />  
+                </div>
+                <div class="mb-3">
+                    <label asp-for="@Model.productModel" class="form-control">Product Model</label>
+                    <span asp-validation-for="@Model.productModel" class="text-danger"></span>
+                    <input type="text" asp-for="@Model.productModel" class="form-control" />
+                </div>
+                <div class="mb-3">
+                    <label asp-for="@Model.productName" class="form-control">Product Name</label>
+                    <span asp-validation-for="@Model.productName" class="text-danger"></span>
+                    <input type="text" asp-for="@Model.productName" class="form-control" />
+                </div>
+                <div class="mb-3">
+                    <label asp-for="@Model.productPrice" class="form-control">Product Price</label>
+                    <span asp-validation-for="@Model.productPrice" class="text-danger"></span>
+                    <input type="text" asp-for="@Model.productPrice" class="form-control" />
+                </div>
+                <div class="mb-3">
+                    <label asp-for="@Model.productCurrency" class="form-control">Product Currency</label>
+                <span asp-validation-for="@Model.productCurrency" class="text-danger"></span>
+                <input type="text" asp-for="@Model.productCurrency" class="form-control" />
+                </div>
+                <div class="mb-3">
+                    <input type="submit" value="send" class="btn btn-primary" />
+                </div>
+            </form>
+        </div>
+    </body>
+</html>
